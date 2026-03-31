@@ -193,7 +193,7 @@ const AddTimerModal = ({ device, onClose,initialDay }) => {
           inputMode="numeric"
           value={formatTime(startH)}
           onChange={(e) => {
-            let val = e.target.value.replace(/\D/g, ""); // ลบตัวอักษรที่ไม่ใช่ตัวเลข
+            let val = e.target.value.replace(/\D/g, "");
             if (val.length > 2) val = val.slice(-2);     // เอาแค่ 2 หลักสุดท้าย
             let num = parseInt(val, 10);
             if (isNaN(num)) num = 0;                     // ถ้าว่างให้เป็น 0

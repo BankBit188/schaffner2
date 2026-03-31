@@ -194,7 +194,7 @@ const AddTimerModal = ({ device, onClose,initialDay }) => {
           value={formatTime(startH)}
           onChange={(e) => {
             let val = e.target.value.replace(/\D/g, "");
-            if (val.length > 2) val = val.slice(-2);     // เอาแค่ 2 หลักสุดท้าย
+            if (val.length > 2) val = val.slice(-2);     
             let num = parseInt(val, 10);
             if (isNaN(num)) num = 0;                     // ถ้าว่างให้เป็น 0
             if (num > 23) num = 23;                      // ชั่วโมงห้ามเกิน 23
